@@ -44,6 +44,8 @@ jobs:
         android.ndk = 25b
         p4a.branch = develop
         icon.filename = %(source.dir)s/icon.png
+        android.accept_sdk_license = True
+        android.skip_update = False
 
         [buildozer]
         log_level = 2
